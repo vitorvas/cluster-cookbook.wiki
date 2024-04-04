@@ -16,6 +16,7 @@ e não exige documentação específica.
 
 Arquivo de referência: [DirectoryServer_enu.pdf](https://github.com/vitorvas/cluster-cookbook/files/14876432/DirectoryServer_enu.pdf)
 
-1 - Criação de usuários no grupo padrão
-2 - Configuração dos clientes (nas máquinas Linux clientes)
+1. Criação de usuários no grupo padrão
+2. Configuração dos clientes (nas máquinas Linux clientes)
+
 
