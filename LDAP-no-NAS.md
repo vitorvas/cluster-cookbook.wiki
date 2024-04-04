@@ -14,4 +14,5 @@ e não exige documentação específica.
 
 ## Configuração do LDAP server
 
+Arquivo de referência: [DirectoryServer_enu.pdf](https://github.com/vitorvas/cluster-cookbook/files/14876432/DirectoryServer_enu.pdf)
 
