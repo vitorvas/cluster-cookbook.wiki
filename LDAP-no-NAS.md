@@ -19,4 +19,15 @@ Arquivo de referência: [DirectoryServer_enu.pdf](https://github.com/vitorvas/cl
 1. Criação de usuários no grupo padrão
 2. Configuração dos clientes (nas máquinas Linux clientes)
 
+### Usando o LDAP server via terminal
+
+1. Painel de Controle -> Terminal e SNMP
+
+User: `cfx`
+Password: <apelido>
+
+Os arquivos de configuração do LDAP Synology fica em
+
+`/usr/syno/etc/openldap`
+
 
